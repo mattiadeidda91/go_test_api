@@ -1,0 +1,30 @@
+[
+  {
+    "id": "SAT-001",
+    "name": "Hubble",
+    "agency": "NASA",
+    "launch_year": 1990,
+    "active": true
+  },
+  {
+    "id": "SAT-002",
+    "name": "James Webb",
+    "agency": "NASA",
+    "launch_year": 2021,
+    "active": true
+  },
+  {
+    "id": "SAT-003",
+    "name": "Sputnik 1",
+    "agency": "USSR",
+    "launch_year": 1957,
+    "active": false
+  },
+  {
+    "id": "SAT-004",
+    "name": "Voyager 1",
+    "agency": "NASA",
+    "launch_year": 1977,
+    "active": true
+  }
+]
